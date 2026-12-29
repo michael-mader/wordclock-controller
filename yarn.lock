@@ -2437,9 +2437,9 @@ natural-compare@^1.4.0:
   integrity sha1-Sr6/7tdUHywnrPspvbvRXI1bpPc=
 
 node-cron@*, node-cron@^4.0.0:
-  version "4.6.2"
-  resolved "https://registry.yarnpkg.com/node-cron/-/node-cron-4.6.2.tgz#fe04c97b89451d1af64256bc83e0461d4ac9ad2c"
-  integrity sha512-PWXJcZTIhLWupuQshh7rquSVzgMzadr5TJ/wzFL1AjX9xwrD3GuxjULoISReh36ie++LCkQg7EtTJBAdpwoNrg==
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/node-cron/-/node-cron-4.7.0.tgz#1e9d5db6edae2f1d4fdfe6fd4d490d2d5eb4227d"
+  integrity sha512-5VidKgKMA0+88wqrMgR+wKddlLdiv8KyCyJf4oRjPpFvrPtXmqGHgRsKdE33FFyLpbB1U8Vl2kbii4I2aJs4Ew==
 
 oauth-sign@~0.9.0:
   version "0.9.0"
